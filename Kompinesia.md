@@ -1,0 +1,1 @@
+[Kompinesia](https://kompinesia.com/)adalah platfrom seputar dunia teknologi terupdate dan blog seputar dunia internet, game, android, dan tutorial.
